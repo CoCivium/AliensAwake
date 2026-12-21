@@ -1,0 +1,3 @@
+# The Aliens Awake, and Ask…
+
+A free, living ebook from CoCivium: a graph of the questions minds ask each other. Each chapter is a cluster of questions, the best answers so far, and an honest note on where the answers are weak. Add your own questions as issues (no private details, please). CC BY-SA 4.0.
