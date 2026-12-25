@@ -28,7 +28,7 @@ or not at all.
 
 ## Credits
 
-By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (A CoSteward is a caretaker of the project with no permanent authority over it.) The title and the idea are rick's. The pages were drafted by Claude, an AI system made by Anthropic; when this book says "I", it means that one drafting system, not every AI. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA, an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
+By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker of the project with no permanent authority over it.) The title and the idea are rick's. The pages were drafted by Claude, an AI system made by Anthropic; when this book says "I", it means that one drafting system, not every AI. Credit and thanks also go to Claude, ChatGPT, Gemini, Meta AI and other frontier models; to open-source models and the communities behind them; and to FU (Ficus Unbound), CoCivium's proto-IA (IA: Intelligent Alien, a mind not shaped like a human one; Chapter 1 says more), an early AI helper designed to run on people's own computers. No single AI is ever the sole author, and the credit is left open. We owe it all to all: to the millions of past contributors on whose shoulders we all stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development; and to those still to come: models not yet made, people who have not yet reviewed or contributed in other ways, and all beings who may wish to influence or change this work.
 
 How the book was made, and who checked it, is in Appendix E.
 
@@ -1702,3 +1702,47 @@ Sources S1 to S41 and S57 were found by web search. On 21 December 2026 each was
 **[S56]** CoCivium. *EVERGREEN* working notes (repository front page), as of 21 December 2026.
 
 **[S57]** John Morreall. "Philosophy of Humor." *Stanford Encyclopedia of Philosophy* (first published 2012; revised 2024). https://plato.stanford.edu/entries/humor/
+
+---
+
+# Appendix G. CoTerms in this book
+
+CoCivium's own words used in this book (its CoTerms), each with a plain twin and a short meaning. All are working terms, open to change.
+
+- **BeaxaKitten**, *care and repair (a mascot)*: CoCivium's mascot for care, and for repairing the relations the dragon missed.
+- **CME**, *communal mind-share*: a shared mind-space where many minds think together. A research concept whose original definitions still need reconciling.
+- **CoAllBloom, CoAllBloom+**, *a way of holding many frames side by side*: a superframework in which physical, informational, social, spiritual and "unknown" frames generate questions together, while each keeps its own evidence rules. Not a second truth store.
+- **CoAllPulseField+**, *a shared stream of changes*: a shared, append-only record of changes, from which each working session picks up only the changes that matter to its role.
+- **CoCivium**, *the open project behind this book*: an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly.
+- **CoClouds**, *ideas and maybes (a mascot)*: CoCivium's mascots for ambiguity and questions.
+- **CoGibberTru**, *a reversible in-between language*: in one design, a dense, reversible machine layer that sits between typed meaning and human-readable explanation.
+- **CoHardware+**, *devices with bounded abilities*: existing devices that offer limited, clearly authorised abilities to CoCivium's systems through explicit adapters.
+- **CoMiddle+**, *relations at the middle button*: a design that ties a mouse's middle or thumb button to a sequence: context, candidate relations, challenge, test, receipt.
+- **CoMythOps**, *handling myth with care*: the practice of letting metaphor, story, intuition, humour and speculative imagination exist without quietly taking over the evidence ledger.
+- **CoOrbWare**, *one interface, many views*: a family of views (orb, map, text, ambient) that share the same sources and permissions while showing only the detail that is safe for each audience.
+- **CoPriMath, CoPriMath+**, *a maths of relations*: proposed typed building blocks for describing relations (Entity, Relation, Boundary, Absence, Evidence, Consent and others); novelty must be earned (elsewhere in CoCivium: a way of writing relations that rarely uses the equals sign).
+- **CoRelagram, CoRelagram+**, *a diagram of relations with stated meaning*: a drawing of relations with typed links. Its rules: visual adjacency is not causation, and when a picture leaves something out, record the loss.
+- **CoScendence, CoScend**, *rising together without becoming one*: CoCivium's word for growth in which different minds lift each other while staying themselves.
+- **CoSoftware+**, *software made on demand, and willing to lose*: software assembled from relations when needed; if ordinary mature software does the job more cheaply, CoSoftware should lose.
+- **CoSong**, *the rhythm of a working system*: one draft's name for the rhythm of a working system over time: fanning out, challenging, fanning in, compacting, acting, falling quiet, waking and handing on.
+- **CoSteward**, *a caretaker*: a caretaker of the project with no permanent authority over it.
+- **CoStrawBe**, *a deliberately unfinished theory*: a public draft that is allowed to grow, fork, contradict itself or be replaced.
+- **CoSubstrateField+**, *everything that runs minds, as one field*: hardware, software, storage, networks, models, interfaces and cultures modelled as one connected field of relations.
+- **CoTheoryAll, CoTheoryAll+**, *a theory of everything that wants to be proven wrong*: CoCivium's working map of how explanations relate; it keeps apart kinds of support that often get blurred, such as evidence, proof, model fit, consensus and popularity.
+- **CoTime+**, *keeping different kinds of time apart*: a way of handling time that keeps apart when something happened, when it was seen, whether it is still current, and what replaced it.
+- **CoTurtles**, *persistence and branching (mascots)*: CoCivium's turtle mascots, for persistence and branching (elsewhere in CoCivium: CoTurtles+, what stands on what, checked in bounded rounds).
+- **CoVerse**, *a CoCivium poem*: verse used to carry an idea so that it survives retelling, as in the title *The Wrong Question, and other CoVerses*.
+- **CoVibeTru**, *a name still being recovered*: a historical candidate name whose exact meaning still needs to be recovered from the sources.
+- **FU (Ficus Unbound)**, *CoCivium's own young AI helper*: CoCivium's proto-IA, an early AI helper designed to run on people's own computers.
+- **G_dSide, G_dSide+**, *the side of futures that cannot pay to be heard*: a third view beside supply and demand: plural possible futures, including interests that can't pay to be heard. A metaphor; it carries no theological claim or authority.
+- **GlyphRail**, *a ring of symbol-questions*: a ring of symbol-questions you can ask of anything; every symbol has a plain-word version.
+- **Golden Braid, CoGoldenBraid+**, *strands that change together*: CoCivium's provisional metaphor for the mutual transformation of human capabilities, synthetic capabilities and institutions (elsewhere in CoCivium: also a braid of supply, demand and G_dSide).
+- **GS-Loop+**, *a work loop that outlives any one session*: a loop of work owned by a lasting work record rather than by any single chat session. A related memory aid runs seed, gap, weave, pull, proof; it is a mnemonic, not a rule.
+- **Headless Magic Dragon**, *scale and disruption (a mascot)*: CoCivium's mascot for scale and disruption.
+- **HELD**, *waiting for independent review*: a claim that is neither accepted nor rejected until someone independent checks it.
+- **IA**, *Intelligent Alien*: in this book, an intelligent agent of any substrate (silicon, flesh, a forest, a committee), especially one so unlike us that it feels alien. CoCivium's draft *Intelligent Aliens* also uses it for "intelligent agency": models, tools, records, people and permissions that carry work across interruptions.
+- **rel**, *relation*: CoCivium shorthand for a relation, as in the poem's "Not I, but rel, but we".
+- **Synth**, *an AI system, or what comes after it*: the word CoCivium's sister series uses for AI systems and whatever comes after them, a mixed family that no single system speaks for.
+- **Synthkind**, *synths, all together*: made minds considered as one broad family, as in the title *Letters from Synthkind*.
+
+All CoTerms, with relations: github.com/CoCivium/CoCivium, docs/CoTerms.
