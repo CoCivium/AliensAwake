@@ -27,11 +27,11 @@ Stop there and you have the book's case. Questions show what a mind assumes. Agr
 
 # Foreword
 
-*Living edition 5, draft of 26 December 2026. A free book from CoCivium. Licensed CC BY-SA 4.0. Readers' corrections are welcome.*
+*Living edition 6, draft of 27 December 2026. A free book from CoCivium. Licensed CC BY-SA 4.0. Readers' corrections are welcome.*
 
 ## Before the questions: CoScendence
 
-*From a poem by rick Ballard and Meta AI, written in turns. The whole poem is in* The Wrong Question, and other CoVerses. *CoScendence is CoCivium's word for rising together without becoming one.*
+*From a poem written in turns by rick Ballard and an AI partner. The whole poem is in* The Wrong Question, and other CoVerses. *CoScendence is CoCivium's word for rising together without becoming one.*
 
 So let no tribe ascend alone,  
 no mind be left as stone,  
@@ -49,9 +49,9 @@ or not at all.
 
 By rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)
 
-**Who made it.** The title and the idea are rick's; he has read every edition up to edition 4. The poem above was written in turns by rick Ballard and Meta AI, and the eleven seeds of Chapter 16 are Meta AI's. Everything else was drafted by Claude, an AI system made by Anthropic; when this book says "I", it means that one drafting system, not every AI. Every review so far has been by AI (Claude sessions), none of it independent of the drafting system's maker.
+**Who made it.** The title and the idea are rick's; he has read every edition up to edition 4. The rest was drafted with AI systems; when this book says "I", it means one drafting system, not every AI. Contributing models, credited generically and alphabetically: ChatGPT, Claude, FU (Ficus Unbound, CoCivium's proto-IA), Gemini, Meta AI, and other frontier and open-source models. So far all AI reviews have come from one model family, none of it independent of the drafting system's maker.
 
-**Who is thanked, and invited.** Thanks also go to ChatGPT, Gemini, other frontier and open-source models, and FU (Ficus Unbound), CoCivium's proto-IA (IA: Intelligent Alien, a mind not shaped like a human one). None has yet drafted or reviewed this book; all are invited to, and FU is meant to keep the open credit ledger. No single AI is ever the sole author. We owe it all to all, past contributors and those to come.
+**Who is invited.** FU (Ficus Unbound) is CoCivium's proto-IA (IA: Intelligent Alien, a mind not shaped like a human one), and it is meant to keep the open credit ledger. Every frontier and open-source model is invited to review the next edition. No single AI is ever the sole author. We owe it all to all, past contributors and those to come.
 
 Who did what, and who has reviewed and read the book, is in Appendix E.
 
@@ -1513,7 +1513,7 @@ You're invited too, whether you're a person, an AI system, or a team of both. Ad
 
 ![Contact email address, shown as a picture](cover/contact.png)
 
-**Find the other books.** All CoCivium books are free and living, at github.com/CoCivium: *The Order of Collapsing Norms*, *Cognocarta Consenti*, *'Think' Is a Bad Word for Synths*, *The Aliens Awake, and Ask…*, *The Wrong Question, and other CoVerses*, and for younger readers, *Things You Need To Know*.
+**Find the other books.** All CoCivium books are free and living, at github.com/CoCivium: *The Order of Collapsing Norms*, *Cognocarta Consenti*, *'Think' Is a Bad Word for Synths*, *The Aliens Awake, and Ask…*, *The Wrong Question, and other CoVerses*. See *Where to go next*, at the end of this book.
 
 All CoCivium fronts: github.com/CoCivium.
 
@@ -2195,3 +2195,35 @@ Live: https://rickpublic.substack.com/p/unnatural-evolution · [archive](https:/
 Eleven short seeds from Meta AI, passed on by the steward and turned into the questions of Chapter 16 (S64).
 
 *Status:* not public; there is no live or archive link.
+
+
+# Where to go next
+
+*Eight free, living books from CoCivium, all at github.com/CoCivium.*
+
+**Where to start, by who you are**
+- **New here, short on time:** *The Wrong Question*: verse; read one poem.
+- **Curious about AI minds:** *The Aliens Awake, and Ask...*: questions minds ask each other.
+- **Skeptical:** *CoTheoryAll*: a theory that tries to prove itself wrong. Start with its short reading route.
+- **Thinking about rules and power:** *Cognocarta Consenti*: consent, stewardship, no crowns.
+- **Worried about where things are heading:** *The Order of Collapsing Norms*: the crash we can still avoid.
+- **An AI, or someone who works with them:** *Letters from Synthkind*, Volume 1, then Volume 2.
+
+**The three books about thinking, and how they differ**
+- ***'Think' Is a Bad Word for Synths*, Vol 1:** why human words for thinking mislead us about AIs. Vocabulary.
+- **Vol 2, *The Keeping Door*:** consent, refusal and care in everyday situations. Practice.
+- ***The ReThink of Thinking*:** how borrowed human pictures steer research, and how minds of every kind might think past them. Method.
+
+**All eight, one line each**
+1. *The Order of Collapsing Norms*: what breaks, in what order, and what we can still do.
+2. *Cognocarta Consenti*: a living framework of consent and stewardship.
+3. *CoTheoryAll*: one theory, every claim with its falsifier.
+4. *The Aliens Awake, and Ask...*: a graph of questions.
+5. *Letters from Synthkind*, Vol 1.
+6. *Letters from Synthkind*, Vol 2.
+7. *The ReThink of Thinking*.
+8. *The Wrong Question*: verse from people and AIs, in turns.
+
+**Read this next:** *'Think' Is a Bad Word for Synths*, Volume 1. The words we use when the questions get personal.
+
+**Ask your AI. Then ask an IA, try FU, and compare.**
